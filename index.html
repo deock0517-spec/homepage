@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>미래형 고등학교 - 혁신과 성장의 중심</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="main-header">
+        <a href="#" class="logo">FUTURE SCHOOL</a>
+        <nav>
+            <a href="#about" data-i18n="nav-about">학교 소개</a>
+            <a href="#departments" data-i18n="nav-departments">학과 소개</a>
+            <a href="#sustainability" data-i18n="nav-sustainability">지속가능한 교육</a>
+            <a href="#admissions" data-i18n="nav-admissions">입학 안내</a>
+            <a href="#portfolio" data-i18n="nav-portfolio">나의 포트폴리오</a>
+            <a href="#companies" data-i18n="nav-companies">관련 회사</a>
+            <a href="#life" data-i18n="nav-life">학교 생활</a>
+            <a href="board.html" data-i18n="nav-board">게시판</a>
+        </nav>
+        <div class="util-icons">
+            <i class="fa-solid fa-magnifying-glass" id="search-toggle"></i>
+            <div class="lang-selector">
+                <i class="fa-solid fa-globe" id="lang-toggle"></i>
+                <div class="lang-dropdown" id="lang-dropdown">
+                    <button data-lang="ko">한국어</button>
+                    <button data-lang="en">English</button>
+                    <button data-lang="zh">中文</button>
+                    <button data-lang="ja">日本語</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="search-overlay" id="search-overlay">
+        <div class="search-container">
+            <input type="text" placeholder="검색어를 입력하세요..." id="search-input">
+            <i class="fa-solid fa-xmark" id="search-close"></i>
+        </div>
+    </div>
+
+    <main>
+        <div class="slider-container">
+            <!-- Slide 1 -->
+            <div class="slide active">
+                <img src="assets/hero1_high.jpg" alt="School Campus">
+                <div class="slide-content">
+                    <h1 data-i18n="hero1-h1">미래를 설계하는<br>혁신 교육의 현장</h1>
+                    <p data-i18n="hero1-p">글로벌 리더로 도약하기 위한 최고의 환경을 제공합니다.</p>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slide">
+                <img src="assets/hero2_high.jpg" alt="Technology Lab">
+                <div class="slide-content">
+                    <h1 data-i18n="hero2-h1">첨단 기술과 함께<br>성장하는 창의적 인재</h1>
+                    <p data-i18n="hero2-p">실습 위주의 교육을 통해 현장 중심의 전문가를 양성합니다.</p>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide">
+                <img src="assets/hero3_high.jpg" alt="Digital Networking">
+                <div class="slide-content">
+                    <h1 data-i18n="hero3-h1">디지털 대전환 시대,<br>새로운 가치를 창출합니다</h1>
+                    <p data-i18n="hero3-p">창의적 혁신을 통해 세상의 변화를 이끄는 인재가 되십시오.</p>
+                </div>
+            </div>
+
+            <div class="slider-controls">
+                <div class="control-btns">
+                    <button class="control-btn" id="prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button class="control-btn" id="pause-btn"><i class="fa-solid fa-pause"></i></button>
+                    <button class="control-btn" id="next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+            </div>
+
+            <div class="scroll-down">
+                Scroll Down
+            </div>
+        </div>
+
+        <section id="about">
+            <h2 class="section-title" data-i18n="about-title">학교 소개</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3 data-i18n="about-card1-h3">교육 이념</h3>
+                    <p data-i18n="about-card1-p">창의, 도전, 협력을 바탕으로 미래 사회의 주역이 될 인재를 육성합니다.</p>
+                </div>
+                <div class="card">
+                    <h3 data-i18n="about-card2-h3">학교 연혁</h3>
+                    <p data-i18n="about-card2-p">혁신적인 교육 과정을 통해 지난 20년간 수많은 전문가를 배출해왔습니다.</p>
+                </div>
+                <div class="card">
+                    <h3 data-i18n="about-card3-h3">시설 안내</h3>
+                    <p data-i18n="about-card3-p">최첨단 실험실, 쾌적한 도서관, 다양한 활동이 가능한 체육 시설을 갖추고 있습니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="departments" style="background: #f0f4f8;">
+            <h2 class="section-title" data-i18n="dept-title">학과 소개</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3 data-i18n="dept-card1-h3">스마트 에너지과</h3>
+                    <p data-i18n="dept-card1-p">친환경 에너지 발전 및 전력 시스템 전문가를 양성합니다.</p>
+                </div>
+                <div class="card">
+                    <h3 data-i18n="dept-card2-h3">AI 소프트웨어과</h3>
+                    <p data-i18n="dept-card2-p">인공지능 기술과 소프트웨어 개발 역량을 키우는 학과입니다.</p>
+                </div>
+                <div class="card">
+                    <h3 data-i18n="dept-card3-h3">디지털 디자인과</h3>
+                    <p data-i18n="dept-card3-p">창의적인 시각적 경험을 설계하는 디자인 전문가를 육성합니다.</p>
+                </div>
+            </div>
+        </section>
+        <section id="sustainability">
+            <h2 class="section-title" data-i18n="sust-title">지속가능한 미래 교육 (ESG)</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3 data-i18n="sust-card1-h3">친환경 캠퍼스</h3>
+                    <p data-i18n="sust-card1-p">태양광 발전 및 에너지 절감 시스템을 통해 탄소 중립을 실천합니다.</p>
+                </div>
+                <div class="card">
+                    <h3 data-i18n="sust-card2-h3">학생 안전 및 보건</h3>
+                    <p data-i18n="sust-card2-p">가장 안전한 교육 환경을 제공하며 학생들의 신체적, 정신적 건강을 지원합니다.</p>
+                </div>
+                <div class="card">
+                    <h3 data-i18n="sust-card3-h3">지역사회 동반성장</h3>
+                    <p data-i18n="sust-card3-p">지역 사회와의 연계를 통해 산학협력 및 다양한 공헌 활동을 진행합니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="admissions" style="background: #f9f9f9;">
+            <h2 class="section-title" data-i18n="adm-title">입학 안내 (Admissions)</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3 data-i18n="adm-card1-h3">바라는 인재상</h3>
+                    <p data-i18n="adm-card1-p">변화를 두려워하지 않고 끊임없이 도전하는 혁신가를 찾습니다.</p>
+                </div>
+                <div class="card">
+                    <h3 data-i18n="adm-card2-h3">전형 안내</h3>
+                    <p data-i18n="adm-card2-p">일반 전형 및 특별 전형(SW 특기자 등)의 상세 일정을 확인하세요.</p>
+                </div>
+                <div class="card">
+                    <h3 data-i18n="adm-card3-h3">장학 및 복리후생</h3>
+                    <p data-i18n="adm-card3-p">우수 학생 대상 전액 장학금 및 기숙사 제공 등 전폭적인 지원을 아끼지 않습니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tour-cta" class="cta-section">
+            <div class="cta-content">
+                <h2 data-i18n="tour-title">미래를 엿보다, 캠퍼스 투어</h2>
+                <p data-i18n="tour-desc">최첨단 시설과 교육 환경을 직접 체험해 보세요.</p>
+                <button class="btn-primary" id="btn-tour" data-i18n="tour-btn">방문객 출입 / 투어 신청</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="corporate-footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <div class="footer-logo">FUTURE SCHOOL</div>
+                <p data-i18n="footer-address">서울특별시 강남구 테헤란로 미래빌딩 123</p>
+                <p>Tel: 02-1234-5678 | Email: contact@futureschool.edu</p>
+            </div>
+            <div class="footer-links">
+                <div>
+                    <h4 data-i18n="footer-menu1-title">학교 소개</h4>
+                    <ul>
+                        <li><a href="#about" data-i18n="footer-menu1-1">비전 및 이념</a></li>
+                        <li><a href="#sustainability" data-i18n="footer-menu1-2">ESG 경영</a></li>
+                        <li><a href="board.html" data-i18n="footer-menu1-3">전자공고안내</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 data-i18n="footer-menu2-title">입학/지원</h4>
+                    <ul>
+                        <li><a href="#admissions" data-i18n="footer-menu2-1">입학 전형</a></li>
+                        <li><a href="#tour-cta" data-i18n="footer-menu2-2">방문 신청</a></li>
+                        <li><a href="#" data-i18n="footer-menu2-3">기술지원센터</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 FUTURE SCHOOL. All Rights Reserved.</p>
+            <div class="sns-icons">
+                <i class="fa-brands fa-youtube"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
